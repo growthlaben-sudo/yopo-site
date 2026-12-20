@@ -3,6 +3,8 @@
 !/index.html
 !/privacy.html
 !/CNAME
+!/robots.txt
+!/sitemap.xml
 !/assets/
 !/.gitignore
 !/.nojekyll
